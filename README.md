@@ -5,7 +5,7 @@ Identifying regulatory directions and predicting gene perturbation responses are
 Here, we present DICI (Decoupled-latent Interventional Causal Inference). DICI infers candidate regulatory relationships without requiring time-series data or a predefined regulatory network. Its key innovation is to learn separate latent representations for shared structural information and sample-specific residual variation. DICI combines shared patterns learned from gene-expression data with candidate-parent inputs selected by directed-edge gates to predict each target gene, while a separate pathway captures sample-specific variation. After model training, DICI keeps the model parameters and latent background fixed while changing the specified input or perturbation condition. This reduces the influence of background variation on predicted responses.
 Evaluations on simulated and real biological datasets show that DICI can identify candidate regulatory directions and predict gene-expression responses to both perturbations seen during training and perturbations excluded from training. Analyses of GWAS summary statistics further show that DICI can estimate how changes in exposure-associated inputs affect predicted outcome effects. Overall, DICI combines regulatory-direction inference with perturbation-response prediction in one framework, providing a way to study regulatory relationships and predict responses to changes in genes or exposure-associated inputs.
 
-![DICI framework](./Fig%201.png)
+![DICI framework](./Fig1.png)
 
 ## Model definitions
 
